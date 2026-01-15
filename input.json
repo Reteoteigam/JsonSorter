@@ -1,0 +1,22 @@
+{
+  "project": "Test-Project",
+  "elements": [
+    { "displayName" : "Task 10" },
+    { "displayName": "Task 1" },
+    { "displayName": "Task 2" },
+    {
+      "NotdisplayName": "Sub-FolderA",
+      "children": [
+        { "displayName": "Z-Element" },
+        { "displayName": "A-Element" }
+      ]
+    },
+    {
+      "displayName": "Sub-FolderB",
+      "children": [
+        { "displayName": "Z-Element" },
+        { "displayName": "A-Element" }
+      ]
+    }
+  ]
+}

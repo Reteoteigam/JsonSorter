@@ -1,0 +1,4 @@
+{
+  "title": "Defektes JSON",
+  "items": [ { "name": "A" }
+// Hier fehlt die schließende Klammer für das Objekt/Array
